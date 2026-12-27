@@ -1,0 +1,8 @@
+[book]
+title = "Understanding Parcel"
+description = "A companion to the Parcel source tree"
+language = "en"
+src = "src"
+
+[output.html.playground]
+runnable = false
