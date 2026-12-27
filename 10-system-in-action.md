@@ -89,7 +89,7 @@ The chain of identities closes the loop: `llama-model` resolves to `<id>`; `<id>
 
 Parcel's design is a series of narrow interfaces built on one rule: never trust bytes or peers you have not verified. Content identity (Chapter 1) makes bytes self-describing; the durable store (Chapter 2) makes verified bytes reusable and crash-safe; the wire protocol (Chapter 3) keeps requests small and shapes bounded; the single-owner swarm loop (Chapter 4) keeps concurrency deterministic; the roster (Chapter 5) is the only access gate; the defensive origin client (Chapter 6) survives imperfect HTTP servers; the pure policy (Chapter 7) makes scheduling testable; the async driver (Chapter 8) turns decisions into verified chunks; and the Unix socket, daemon, and CLI (Chapters 9) let short-lived commands drive a long-lived process.
 
-To go deeper, start at `src/lib.rs` for the module map, then follow the call chain of one `parcel fetch` from `src/cli.rs` to `run_download` in `src/scheduler.rs`; the source index in `index.md` maps every file and symbol back to its chapter.
+To go deeper, start at `src/lib.rs` for the module map, then follow the call chain of one `parcel fetch` from `src/cli.rs` to `run_download` in `src/scheduler.rs`; the source index in `source-index.md` maps every file and symbol back to its chapter.
 
 ---
 

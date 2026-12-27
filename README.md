@@ -6,7 +6,7 @@ Parcel distributes large immutable files — build artifacts, model weights, dat
 
 This book explains how the implementation in `src/` works and why it takes the shape it does. It is written to be read beside the code: each chapter points you at the exact files and functions to open, gives you a concrete case to reason through, and then shows what the code does with it. The repository supplies the complete implementation; these pages supply the reasoning that makes the implementation legible.
 
-[Read the introduction](00-preface.md) · [Contents](#contents) · [Source index](index.md)
+[Read the introduction](00-preface.md) · [Contents](#contents) · [Source index](source-index.md)
 
 ## Contents
 
@@ -32,7 +32,7 @@ This book explains how the implementation in `src/` works and why it takes the s
 
 **Putting it together**
 - [Chapter 10: One gigabyte, five nodes, one dead peer](10-system-in-action.md)
-- [Source index](index.md)
+- [Source index](source-index.md)
 
 ## Preview with mdBook
 
@@ -45,7 +45,7 @@ mdbook serve parcel-book2 --open
 
 Visit [localhost:3000](http://localhost:3000). To generate the static site without starting a server, run `mdbook build parcel-book2`. Git ignores the generated `parcel-book2/book/` directory.
 
-Edit the numbered files here. The [sidebar](src/SUMMARY.md) uses symbolic links in `src/` to keep one copy of each chapter. The preface opens the book, and `src/source-index.md` points to `index.md` so the source index has its own URL.
+Edit the numbered files here. The [sidebar](src/SUMMARY.md) uses symbolic links in `src/` to keep one copy of each chapter. The preface opens the book, and `index.md` points to `00-preface.md` for GitHub Pages. The mdBook link `src/source-index.md` points to `source-index.md` so the source index has its own URL.
 
 ## Publish with GitHub Pages
 
