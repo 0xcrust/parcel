@@ -171,3 +171,7 @@ Rejected bytes (from bad chunks) and duplicate bytes (from endgame) are tracked 
 We can trace every assignment `tick` emits, name the tie-breakers that keep five nodes from locking step, explain why the origin is paced by grace, jitter, and pipeline caps, and account for every byte in `Counters`.
 
 A list of `Assignment`s is still just a decision. Chapter 8 opens the async driver that executes them: `run_download`, `JoinSet`, `spawn_fetch`, `refresh_peers`, and the progress events a CLI can watch while seeding continues even if that CLI disconnects.
+
+---
+
+[Next → Chapter 8 · Turning decisions into bytes](08-download-driver.md)

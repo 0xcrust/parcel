@@ -138,3 +138,7 @@ What happens when five nodes finish chunks at the same instant? Each `write_veri
 ## What we can now say
 
 We have a place to put verified bytes that is honest after a crash, that lets transfers resume, and that never serves data it cannot check. With content identity (Chapter 1) and durable storage (Chapter 2) established, we can turn to the question of how bytes get here in the first place: what exactly does Parcel ask a neighbour over the network?
+
+---
+
+[Next → Chapter 3 · Three questions for a neighbour](03-wire-protocol.md)

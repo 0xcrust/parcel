@@ -124,3 +124,7 @@ Look at `NetCommand::RequestChunkMap` in `src/net.rs` and its wrapper `NetHandle
 Parcel's wire protocol is a small, read-only vocabulary over QUIC request-response: ask for the manifest, ask which chunks a peer holds, ask for one chunk. Every response is treated as untrusted. The network layer checks that responses have the expected shape and, for manifests, the expected identity; the store performs the cryptographic check on chunk bytes. The limits on message sizes and concurrent streams bound the memory a misbehaving peer can consume.
 
 We have described *messages* but not the *conversation manager*: what happens when several requests are in flight to different peers, how a reply finds the task that asked for it, and how a busy peer is handled without stalling the whole node. That is the single swarm event loop, the subject of Chapter 4.
+
+---
+
+[Next → Chapter 4 · One task owns the conversation](04-swarm-loop.md)

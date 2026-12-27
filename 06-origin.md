@@ -116,3 +116,7 @@ Compare the origin to the peer network from Chapter 5. The roster is the *only* 
 We have a client that can resolve a name, fetch and verify a manifest, and pull one exact chunk over HTTP while surviving servers that ignore ranges, truncate bodies, lie about offsets, or compress responses. We also have a reference origin that stores immutable ID-keyed bytes and binds names last.
 
 We have not yet answered the scheduling question: given a 1 GiB manifest and a set of peers plus this origin, *which* source should fetch *which* chunk, how many in flight, and what happens when a source fails? That policy lives in one pure Rust struct, which we open in Chapter 7.
+
+---
+
+[Next → Chapter 7 · Deciding who fetches what](07-scheduling-policy.md)

@@ -197,3 +197,7 @@ The single-owner actor chooses determinism and locality: event handling is seque
 We can now follow any outbound request from a `NetHandle` method to the exact waiting task, whether it succeeds, returns a protocol error, or times out, and explain why out-of-order replies cannot be confused. We can also explain why an inbound chunk request cannot freeze the node and what `Busy` means.
 
 One question remains before any bytes move: how does our daemon find peers in the first place, and why is it allowed to talk to them at all? That brings us to identity, discovery, and the roster in Chapter 5.
+
+---
+
+[Next → Chapter 5 · Who is allowed to speak](05-identity-and-trust.md)

@@ -134,3 +134,7 @@ Here is a naming trap worth flagging. `StatsReport::peer_sources` is computed as
 We have covered all thirteen Rust files in `src/`: content identity and storage, wire protocol and swarm actor, identity and trust, origin and range hazards, scheduling policy and driver, IPC, daemon, and CLI. Every layer has one clear owner and a narrow interface to the next.
 
 One exercise remains: put the whole machine in motion. Chapter 10 runs the acceptance scenario end to end — 1 GiB, five nodes, one serving node killed mid-transfer, and the 2 GB origin budget — and reads the results back through the code we have built.
+
+---
+
+[Next → Chapter 10 · One gigabyte, five nodes, one dead peer](10-system-in-action.md)

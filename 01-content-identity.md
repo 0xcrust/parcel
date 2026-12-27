@@ -186,3 +186,7 @@ The third failure is more interesting because it exposes a boundary of the `MAX_
 Given a 32-byte artifact ID and its canonical manifest, we can verify any chunk from any source, with no opinion about who that source is. That is the guarantee every later layer consumes: the network layer can safely carry untrusted bytes, the scheduler can freely switch sources mid-download, and the store can serve chunks it re-verifies on read.
 
 We have not yet said where the manifest comes from (Chapter 3 and Chapter 6), nor where verified chunks live so they survive a restart. A hash is only as good as the storage that remembers it. Next we open the local content store and examine the crash-safety invariant that turns "verified" into "durably ours."
+
+---
+
+[Next → Chapter 2 · A store that never lies](02-content-store.md)

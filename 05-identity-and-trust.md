@@ -126,3 +126,7 @@ Each of these is a distinct boundary; guessing at the scheduler or the content h
 We have a node with a persistent identity, a single gate that decides who may connect, a stack of discovery behaviours that fill an address book, and an authenticated way to dial. Together with Chapters 3 and 4, peer-to-peer transfer is now fully described.
 
 Peers are not always available, though — a brand-new artifact might exist only on the origin, and a late chunk might need a source no peer holds. Chapter 6 turns to the HTTP origin and the traps hidden in ordinary range requests.
+
+---
+
+[Next → Chapter 6 · The origin and the hazards of Range requests](06-origin.md)

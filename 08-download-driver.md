@@ -160,3 +160,7 @@ Two honest gaps belong here. First, if `run_download` returns an error before co
 We can follow a chunk from `Assignment` through `spawn_fetch`, `NetHandle` or `OriginClient`, `verify_chunk`, `write_verified_chunk`, `process_result`, and `ProgressEvent::Update`, and explain why the policy stays on one task while the work fans out.
 
 There is one layer left around the transfer engine: the Unix-socket IPC, the daemon that owns the store, lock, and download tasks, and the `clap` CLI that ties it all together. Chapter 9 opens that boundary.
+
+---
+
+[Next → Chapter 9 · A conversation through a socket](09-daemon-and-cli.md)

@@ -8,6 +8,37 @@ Parcel's answer is to let anyone who holds an artifact — or even just *part* o
 
 Every chapter is a piece of that answer. The constraints pull against each other. Trusting peers saves bandwidth but invites corruption, so we need a way to check bytes that does not depend on who sent them. Waiting patiently for peers saves origin bandwidth but risks stalling, so we need a policy that knows when to give up and use the server. Serving partial downloads lets five simultaneous fetches help one another instead of all leaning on the origin, but it means the network layer must never block on disk. And all of this has to survive a process restart, a disconnected colleague, or a `kill -9`.
 
+## Contents
+
+[Introduction](#introduction-the-problem-and-the-shape-of-the-answer)
+
+**Part I · Establish what can be trusted**
+
+- [Chapter 1 · Naming a file by its contents](01-content-identity.md)
+- [Chapter 2 · A store that never lies](02-content-store.md)
+
+**Part II · Ask a neighbour for bytes**
+
+- [Chapter 3 · Three questions for a neighbour](03-wire-protocol.md)
+- [Chapter 4 · One task owns the conversation](04-swarm-loop.md)
+- [Chapter 5 · Who is allowed to speak](05-identity-and-trust.md)
+
+**Part III · Fill the gaps with an origin**
+
+- [Chapter 6 · The origin and the hazards of Range requests](06-origin.md)
+
+**Part IV · Choose, coordinate, deliver**
+
+- [Chapter 7 · Deciding who fetches what](07-scheduling-policy.md)
+- [Chapter 8 · Turning decisions into bytes](08-download-driver.md)
+- [Chapter 9 · A conversation through a socket](09-daemon-and-cli.md)
+
+**Putting it together**
+
+- [Chapter 10 · One gigabyte, five nodes, one dead peer](10-system-in-action.md)
+
+[Source index](source-index.md)
+
 ## Who this book is for
 
 You should be comfortable with basic programming — variables, functions, conditionals, loops, structs, and the idea of a network request. You do *not* need prior Rust, SQLite, libp2p, cryptography, or distributed-systems experience. Where the code leans on one of these, the chapter teaches the part you need before asking you to judge a decision that depends on it.
@@ -91,3 +122,7 @@ Origin saved   79.2%
 Every number in that report comes from a specific decision we will examine. Why 1 MiB chunks? Because a 2.4 GB file is about 2,300 of them, small enough that losing one in-flight chunk is cheap to retry and the manifest stays around 74 KiB. Why verify chunks individually *and* the whole file? Because one check catches a lying peer, the other catches our own assembly bugs. Why serve partial files? Because otherwise four simultaneous fetches of the same model all lean on the origin. Why a grace period before using the origin? Because peers need a moment to be discovered and to advertise their chunks.
 
 We are ready to start at the bottom of the stack, where the guarantee that makes all of this possible is created: the content identity.
+
+---
+
+[Next → Chapter 1 · Naming a file by its contents](01-content-identity.md)
